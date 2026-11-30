@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:mod_loaded", "modid": "modern_industrialization"}
+  ],
+  "type": "modern_industrialization:macerator",
+  "duration": 100,
+  "eu": 2,
+  "item_inputs": [
+    {"item": "aeenchantment:imbued_crystal", "amount": 1}
+  ],
+  "item_outputs": [
+    {"item": "aeenchantment:imbued_crystal_dust", "amount": 1}
+  ]
+}

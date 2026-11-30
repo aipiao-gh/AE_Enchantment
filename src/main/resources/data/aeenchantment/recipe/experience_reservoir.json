@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["GCG", "ILI", "III"],
+  "key": {
+    "G": {"item": "ae2:quartz_glass"},
+    "C": {"item": "ae2:certus_quartz_crystal"},
+    "I": {"item": "minecraft:iron_ingot"},
+    "L": {"item": "minecraft:lapis_lazuli"}
+  },
+  "result": {"id": "aeenchantment:experience_reservoir"}
+}

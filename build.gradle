@@ -1,0 +1,76 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+group = 'dev.aeenchantment'
+version = mod_version
+base.archivesName = 'aeenchantment'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+def wirelessTerminalsVersion = '19.5.1'
+def wirelessTerminals = "maven.modrinth:applied-energistics-2-wireless-terminals:${wirelessTerminalsVersion}"
+def wirelessApiName = "de.mari_023.ae2wtlib_api-${wirelessTerminalsVersion}.jar"
+def wirelessApiDirectory = layout.buildDirectory.dir('dependencies/wireless-terminals')
+
+configurations {
+    wirelessTerminalDistribution {
+        canBeConsumed = false
+        transitive = false
+    }
+}
+
+// The published mod ships its API as a nested JAR. Use it only at compile time.
+def extractWirelessApi = tasks.register('extractWirelessApi', Sync) {
+    from({ zipTree(configurations.wirelessTerminalDistribution.singleFile) }) {
+        include "META-INF/jarjar/${wirelessApiName}"
+        eachFile { path = name }
+        includeEmptyDirs = false
+    }
+    into wirelessApiDirectory
+}
+
+repositories {
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup('maven.modrinth') }
+    }
+}
+
+dependencies {
+    implementation "maven.modrinth:ae2:${ae2_version}"
+    runtimeOnly 'maven.modrinth:guideme:21.1.22'
+    compileOnly "maven.modrinth:neoecoae:${eco_version}"
+    wirelessTerminalDistribution wirelessTerminals
+    compileOnly files(wirelessApiDirectory.map { it.file(wirelessApiName) }).builtBy(extractWirelessApi)
+    if (providers.gradleProperty('withCompat').isPresent() || providers.gradleProperty('withWirelessTerminals').isPresent()) {
+        runtimeOnly wirelessTerminals
+    }
+    if (providers.gradleProperty('withCompat').isPresent()) {
+        runtimeOnly "maven.modrinth:neoecoae:${eco_version}"
+        runtimeOnly 'maven.modrinth:ldlib:Zrj8M2XK'
+    }
+}
+
+neoForge {
+    version = neo_version
+    runs {
+        client { client() }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+    }
+    mods {
+        aeenchantment { sourceSet sourceSets.main }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.named('processResources', ProcessResources) {
+    inputs.property 'mod_version', mod_version
+    filesMatching('META-INF/neoforge.mods.toml') { expand(mod_version: mod_version) }
+}

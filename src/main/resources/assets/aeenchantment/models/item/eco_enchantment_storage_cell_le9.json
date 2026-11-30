@@ -1,0 +1,6 @@
+{
+  "parent": "neoecoae:item/cell/eco_item_cell_256m",
+  "textures": {
+    "layer0": "aeenchantment:item/eco_cells/enchantment_cell_housing"
+  }
+}

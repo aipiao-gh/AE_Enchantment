@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schema.json",
+  "includes": ["../../common/common.json", "../../common/player_inventory.json"],
+  "helpTopic": "ae2:items-blocks-machines/terminals.md",
+  "slots": {
+    "aeenchantment:deposit_book": {"left": 42, "bottom": 126},
+    "aeenchantment:withdraw_book": {"left": 125, "bottom": 126}
+  },
+  "images": {
+    "header": {
+      "texture": "aeenchantment:textures/guis/enchantment_terminal.png",
+      "srcRect": [0, 0, 195, 18]
+    },
+    "list": {
+      "texture": "aeenchantment:textures/guis/enchantment_terminal.png",
+      "srcRect": [0, 40, 195, 1]
+    },
+    "footer": {
+      "texture": "aeenchantment:textures/guis/enchantment_terminal.png",
+      "srcRect": [0, 98, 195, 153]
+    },
+    "scrollbarTop": {
+      "texture": "guis/terminal.png",
+      "srcRect": [178, 17, 6, 3]
+    },
+    "scrollbarTrack": {
+      "texture": "guis/terminal.png",
+      "srcRect": [178, 20, 6, 1]
+    },
+    "scrollbarBottom": {
+      "texture": "guis/terminal.png",
+      "srcRect": [178, 70, 6, 1]
+    }
+  },
+  "text": {
+    "dialog_title": {
+      "text": {"translate": "item.aeenchantment.enchantment_terminal"},
+      "position": {"left": 8, "top": 6}
+    },
+    "deposit_port": {
+      "text": {"translate": "gui.aeenchantment.enchantment_terminal.deposit"},
+      "position": {"left": 17, "bottom": 144}
+    },
+    "withdraw_port": {
+      "text": {"translate": "gui.aeenchantment.enchantment_terminal.withdraw"},
+      "position": {"left": 100, "bottom": 144}
+    }
+  },
+  "widgets": {
+    "search": {"left": 118, "top": 4, "width": 50, "height": 12},
+    "scrollbar": {"left": 175, "top": 18}
+  }
+}

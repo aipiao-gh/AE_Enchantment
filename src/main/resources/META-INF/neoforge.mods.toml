@@ -1,0 +1,52 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "aeenchantment"
+version = "${mod_version}"
+displayName = "AE Enchantment"
+description = "Enchantment storage items for Applied Energistics 2."
+
+[[mixins]]
+config = "aeenchantment.mixins.json"
+
+[[dependencies.aeenchantment]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.aeenchantment]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.113,21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.aeenchantment]]
+modId = "ae2"
+type = "required"
+versionRange = "[19.2.4,19.3)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.aeenchantment]]
+modId = "ae2wtlib"
+type = "optional"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.aeenchantment]]
+modId = "ae2wtlib_api"
+type = "optional"
+ordering = "BEFORE"
+side = "BOTH"
+
+[[dependencies.aeenchantment]]
+modId = "neoecoae"
+type = "optional"
+versionRange = "[21.2.0,21.3)"
+ordering = "AFTER"
+side = "BOTH"

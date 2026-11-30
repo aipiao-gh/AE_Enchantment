@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["GCG", "C C", "III"],
+  "key": {
+    "G": {"item": "ae2:quartz_glass"},
+    "C": {"item": "aeenchantment:imbued_crystal"},
+    "I": {"item": "minecraft:iron_ingot"}
+  },
+  "result": {"id": "aeenchantment:enchantment_storage_housing"}
+}

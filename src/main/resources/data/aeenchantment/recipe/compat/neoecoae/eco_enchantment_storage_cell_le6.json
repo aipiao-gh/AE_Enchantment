@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:mod_loaded", "modid": "neoecoae"}
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {"item": "aeenchantment:eco_enchantment_matrix_housing"},
+    {"item": "neoecoae:eco_cell_component_64m"}
+  ],
+  "result": {"id": "aeenchantment:eco_enchantment_storage_cell_le6"}
+}

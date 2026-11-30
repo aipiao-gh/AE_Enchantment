@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:mod_loaded", "modid": "ae2wtlib"},
+    {"type": "neoforge:mod_loaded", "modid": "ae2wtlib_api"}
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["R", "T", "C"],
+  "key": {
+    "R": {"item": "ae2:wireless_receiver"},
+    "T": {"item": "aeenchantment:enchantment_terminal"},
+    "C": {"item": "ae2:dense_energy_cell"}
+  },
+  "result": {"id": "aeenchantment:wireless_enchantment_terminal"}
+}

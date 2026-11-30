@@ -1,0 +1,12 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:mod_loaded", "modid": "enderio"}
+  ],
+  "type": "enderio:sag_milling",
+  "bonus": "none",
+  "energy": 2400,
+  "input": {"item": "aeenchantment:imbued_crystal"},
+  "outputs": [
+    {"item": {"id": "aeenchantment:imbued_crystal_dust", "count": 1}}
+  ]
+}

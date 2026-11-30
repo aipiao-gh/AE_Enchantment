@@ -1,0 +1,8 @@
+{
+  "parent": "ae2:part/display_off",
+  "textures": {
+    "lightsBright": "aeenchantment:part/enchantment_terminal_bright",
+    "lightsMedium": "aeenchantment:part/enchantment_terminal_medium",
+    "lightsDark": "aeenchantment:part/enchantment_terminal_dark"
+  }
+}

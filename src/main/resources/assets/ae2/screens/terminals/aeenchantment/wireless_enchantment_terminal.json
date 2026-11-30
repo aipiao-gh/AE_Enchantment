@@ -1,0 +1,9 @@
+{
+  "includes": ["enchantment_terminal.json", "../../wtlib/universal_terminal.json"],
+  "text": {
+    "dialog_title": {
+      "text": {"translate": "gui.aeenchantment.enchantment_terminal.wireless_title"},
+      "position": {"left": 8, "top": 6}
+    }
+  }
+}

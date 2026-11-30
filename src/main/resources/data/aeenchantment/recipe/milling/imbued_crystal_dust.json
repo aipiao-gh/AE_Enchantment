@@ -1,0 +1,13 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:mod_loaded", "modid": "create"}
+  ],
+  "type": "create:milling",
+  "ingredients": [
+    {"item": "aeenchantment:imbued_crystal"}
+  ],
+  "processing_time": 200,
+  "results": [
+    {"id": "aeenchantment:imbued_crystal_dust"}
+  ]
+}

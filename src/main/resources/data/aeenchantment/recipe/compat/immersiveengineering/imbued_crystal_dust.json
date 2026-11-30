@@ -1,0 +1,9 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:mod_loaded", "modid": "immersiveengineering"}
+  ],
+  "type": "immersiveengineering:crusher",
+  "energy": 3200,
+  "input": {"item": "aeenchantment:imbued_crystal"},
+  "result": {"id": "aeenchantment:imbued_crystal_dust", "count": 1}
+}

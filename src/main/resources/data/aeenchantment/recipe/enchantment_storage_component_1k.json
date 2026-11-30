@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["RCR", "CPC", "RCR"],
+  "key": {
+    "R": {"item": "minecraft:redstone"},
+    "C": {"item": "aeenchantment:imbued_crystal"},
+    "P": {"item": "ae2:logic_processor"}
+  },
+  "result": {"id": "aeenchantment:enchantment_storage_component_1k"}
+}

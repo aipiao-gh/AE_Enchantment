@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:mod_loaded", "modid": "neoecoae"}
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["CRC", "R R", "III"],
+  "key": {
+    "C": {"item": "neoecoae:crystal_matrix"},
+    "R": {"item": "minecraft:redstone"},
+    "I": {"item": "aeenchantment:imbued_crystal"}
+  },
+  "result": {"id": "aeenchantment:eco_enchantment_matrix_housing"}
+}

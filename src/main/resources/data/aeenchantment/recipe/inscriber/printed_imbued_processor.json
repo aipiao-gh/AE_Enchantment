@@ -1,0 +1,9 @@
+{
+  "type": "ae2:inscriber",
+  "ingredients": {
+    "middle": {"item": "aeenchantment:imbued_crystal"},
+    "top": {"item": "aeenchantment:imbued_processor_press"}
+  },
+  "mode": "inscribe",
+  "result": {"id": "aeenchantment:printed_imbued_processor", "count": 1}
+}

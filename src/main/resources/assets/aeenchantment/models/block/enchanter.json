@@ -1,0 +1,8 @@
+{
+  "parent": "ae2:block/charger",
+  "textures": {
+    "base": "aeenchantment:block/enchanter",
+    "particle": "aeenchantment:block/enchanter"
+  },
+  "render_type": "minecraft:cutout"
+}

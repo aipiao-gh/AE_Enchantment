@@ -1,0 +1,6 @@
+{
+  "parent": "neoecoae:block/cell/storage_cell_l9_item",
+  "textures": {
+    "type": "aeenchantment:block/storage/drive_cells/enchantment_cell_type"
+  }
+}

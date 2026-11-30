@@ -1,0 +1,8 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:mod_loaded", "modid": "mekanism"}
+  ],
+  "type": "mekanism:crushing",
+  "input": {"item": "aeenchantment:imbued_crystal", "count": 1},
+  "output": {"id": "aeenchantment:imbued_crystal_dust", "count": 1}
+}

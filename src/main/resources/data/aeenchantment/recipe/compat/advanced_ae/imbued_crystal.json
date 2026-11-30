@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {"type": "neoforge:mod_loaded", "modid": "advanced_ae"}
+  ],
+  "type": "advanced_ae:reaction",
+  "input_energy": 50000,
+  "input_fluid": {
+    "amount": 500,
+    "ingredient": {"tag": "c:experience"}
+  },
+  "input_items": [
+    {"amount": 32, "ingredient": {"item": "ae2:certus_quartz_crystal"}},
+    {"amount": 32, "ingredient": {"item": "aeenchantment:imbued_crystal_dust"}}
+  ],
+  "output": {
+    "#": 64,
+    "#t": "ae2:i",
+    "id": "aeenchantment:imbued_crystal"
+  }
+}
